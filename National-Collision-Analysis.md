@@ -11,32 +11,32 @@ Vehicle sequence number, vehicle type, vehicle model year
 **Person level data elements:**
 Person sequence number, Person sex, Person age, Person position, Medical treatment required, Safety device used, Road user class
 
-The dataset consists a total of 6,772,563 records and 23 attributes. 
+The dataset consists of a total of 6,772,563 records and 23 attributes. 
 
 # 3. Exploring the dataset
 ![](https://github.com/louislau66/Canada_National_Collision_Analysis_R-/blob/master/image/1.PNG)
 
 # 4. Number of collisions(1999~ 2017)
-The number of collisions have decreased between 1999 and 2017 about 27%. There are multiple factors could contribute to this change:
+The number of collisions has decreased between 1999 and 2017 about 27%. There are multiple factors could contribute to this change:
 * More police patrol on road.
-* Heavy penalty on impaired driving and distracted driving let drivers pay more attention on driving.
-* More safety features on new vehicles increase driving safety (blind spot monitor, back-up camera, lane departure warning, adaptive cruise control...etc.)
+* Heavy penalty on impaired driving and distracted driving let drivers pay more attention to driving.
+* More safety features on new vehicles increase driving safety (blind-spot monitor, back-up camera, lane departure warning, adaptive cruise control...etc.)
 * Improving road condition
      …
 
 ![](https://github.com/louislau66/Canada_National_Collision_Analysis_R-/blob/master/image/Picture2.png)
 
 # 5. Licensed Drivers by Gender & Age 2017
-Let’s first check there are how many licensed drivers. And their age and gender distribution. Information was obtained from Government of Canada website:  
+Let’s first check there are how many licensed drivers. And their age and gender distribution. Information was obtained from the Government of Canada website:  
 https://www.tc.gc.ca/eng/motorvehiclesafety/canadian-motor-vehicle-traffic-collision-statistics-2017.html
 
 ![](https://github.com/louislau66/Canada_National_Collision_Analysis_R-/blob/master/image/Picture3.png)
 
 # 6. Driver involved in collisions by age 2017
-Young drivers (<34) are the group of drivers most likely to involved in accidents. There are number of factors that contribute to the high risk experienced by these drivers: Driving skill, Careless driving (speeding, distracted driving...etc.), and other social factors like when and how often they drive.
+Young drivers (<34) are the group of drivers most likely to involved in accidents. There are several factors that contribute to the high risk experienced by these drivers: Driving skill, Careless driving (speeding, distracted driving...etc.), and other social factors like when and how often they drive.
 
 
-Age group of 25~34 yrs old is highest risk among all age groups.
+Age group of 25~34 yrs old is the highest risk among all age groups.
 
 ![](https://github.com/louislau66/Canada_National_Collision_Analysis_R-/blob/master/image/Picture4.png)
 ![](https://github.com/louislau66/Canada_National_Collision_Analysis_R-/blob/master/image/Picture5.png)
@@ -46,12 +46,12 @@ Age group of 25~34 yrs old is highest risk among all age groups.
 ![](https://github.com/louislau66/Canada_National_Collision_Analysis_R-/blob/master/image/Picture7.png)
 
 # 8. Collision hour distribution
-We observe more accidents in afternoon traffic hours (3pm~5pm). Accidents occurred in afternoon rush hours are much higher than the morning rush hours. Drivers may be tired after a long day work and consequently less focus on driving and also their reaction time slows down. 
+We observe more accidents in afternoon traffic hours (3 pm ~5 pm). Accidents that occurred in afternoon rush hours are much higher than the morning rush hours. Drivers may be tired after a long day work and consequently, less focus on driving and also their reaction time slows down. 
 
 ![](https://github.com/louislau66/Canada_National_Collision_Analysis_R-/blob/master/image/Picture8.png)
 
 # 9. Age of car involved in collision
-We can see the new cars are more likely get involved in collisions than the old cars. This is in contrast to what I expected. Further investigation is needed to find the root causes. 
+We can see the new cars are more likely to get involved in collisions than old cars. This is in contrast to what I expected. Further investigation is needed to find the root causes. 
 
 ![](https://github.com/louislau66/Canada_National_Collision_Analysis_R-/blob/master/image/Picture9.png)
 
@@ -71,8 +71,6 @@ We can see the new cars are more likely get involved in collisions than the old 
 # 12. Summary
 
 ![](https://github.com/louislau66/Canada_National_Collision_Analysis_R-/blob/master/image/Picture12.png)
-
-
 
 
 
