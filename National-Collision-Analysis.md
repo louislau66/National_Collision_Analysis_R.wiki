@@ -33,7 +33,7 @@ https://www.tc.gc.ca/eng/motorvehiclesafety/canadian-motor-vehicle-traffic-colli
 ![](https://github.com/louislau66/Canada_National_Collision_Analysis_R-/blob/master/image/Picture3.png)
 
 # 6. Driver involved in collisions by age 2017
-Young drivers (<34) are the group of drivers most likely to involved in accidents. There are several factors that contribute to the high risk experienced by these drivers: Driving skill, Careless driving (speeding, distracted driving...etc.), and other social factors like when and how often they drive.
+Young drivers (<34) are the group of drivers most likely to involved in accidents. Several factors contribute to the high risk experienced by these drivers: Driving skill, Careless driving (speeding, distracted driving...etc.), and other social factors like when and how often they drive.
 
 
 Age group of 25~34 yrs old is the highest risk among all age groups.
@@ -71,6 +71,5 @@ We can see the new cars are more likely to get involved in collisions than old c
 # 12. Summary
 
 ![](https://github.com/louislau66/Canada_National_Collision_Analysis_R-/blob/master/image/Picture12.png)
-
 
 
